@@ -209,3 +209,11 @@ The [for-each block](Loops#for-each) in the Control category performs an operati
 This does not remove the items from the original list.
 
 See also the examples of the [loop termination blocks](Loops#loop-termination-blocks).
+
+# Reversing a list
+
+The **reverse** block makes a new list with the same items as the connected list, but in the opposite order. For example, these blocks:
+
+![reverse list](https://github.com/user-attachments/assets/c20d6f7c-9e24-4aea-85be-a7d788c09e93)
+
+Will make the list `flipped` contain "c", "b", and "a" in that order.
