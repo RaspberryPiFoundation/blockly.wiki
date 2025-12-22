@@ -30,6 +30,29 @@ The **to...append text** block adds the given text to the specified variable.  I
 
 ![](text-append.png)
 
+## Reversing text
+
+The **reverse** block reverses the order of the letters in the given text. For example, this block:
+
+![reverse](https://github.com/user-attachments/assets/1133a9b4-0a88-4cbb-ab97-fe2f2e880739)
+
+Will create the text "sdrawkcab"
+
+## Replacing substrings
+
+The **replace with in** block replaces all occurrences of the first text with the second text in the third text. For example, this block:
+
+![replace](https://github.com/user-attachments/assets/96b9e070-20bd-444d-b560-0bf13c9e8fef)
+
+will result in "I like turtles", since it replaces the "chocolate" in "I like chocolate" with "turtles".
+
+## Counting substrings
+
+The **count in** block determines how many times the first text occurs in the second text. For example, this block:
+
+![count](https://github.com/user-attachments/assets/a7fcef9d-f1fb-4dc6-84fd-8c04b0433b49)
+
+will return 2, because the text "aa" is found in "aaron aardvark" twice.
 
 ## Text length
 
